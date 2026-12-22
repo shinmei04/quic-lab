@@ -1,0 +1,16 @@
+# Go binaries
+quic-lab
+*.exe
+
+# Experiment outputs (Step 1-2〜)
+*.log
+*.pcap
+*.pcapng
+*.qlog
+*.sqlog
+
+# OS / Editor
+.DS_Store
+
+# Reference source (separate git repo)
+quic-go-src/
